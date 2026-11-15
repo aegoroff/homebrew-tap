@@ -4,24 +4,24 @@
 class Hc < Formula
   desc "Hash Calculator is the console tool that can calculate about 70 cryptographic hashes of strings and files."
   homepage "https://github.com/aegoroff/hc"
-  version "6.2.0"
+  version "6.2.1"
   license "LGPL-3.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/aegoroff/hc/releases/download/6.2.0/hc-6.2.0-x86_64-unknown-macos-none.tar.gz"
-      sha256 "265fc55c09698283867e7efd4a20124c11fae7927e21402ba8addf1ca1c229e7"
+      url "https://github.com/aegoroff/hc/releases/download/6.2.1/hc-6.2.1-x86_64-unknown-macos-none.tar.gz"
+      sha256 "80ff0f85242672a5ce865c80ce1ae319f9926a985c16a51d571743dd79290c20"
     end
     if Hardware::CPU.arm?
-      url "https://github.com/aegoroff/hc/releases/download/6.2.0/hc-6.2.0-aarch64-unknown-macos-none.tar.gz"
-      sha256 "81c0a2abe4cf84c184f972e228237a23427ad094bfcda5d34fe2c853c2820623"
+      url "https://github.com/aegoroff/hc/releases/download/6.2.1/hc-6.2.1-aarch64-unknown-macos-none.tar.gz"
+      sha256 "e8e88a57e6266eefe43d87eadeea5cddb6b0c3f7bd6da3edf222d657c338b2b7"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel?
-      url "https://github.com/aegoroff/hc/releases/download/6.2.0/hc-6.2.0-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "7f28d4abb29105eedc3d703c1440f48cc7fa28c4de05cb464ab603c05e74b097"
+      url "https://github.com/aegoroff/hc/releases/download/6.2.1/hc-6.2.1-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "f77ec55469de8ba941136743c54eb27a87477ea8e7f561fdc2c4bed6a1df168c"
     end
   end
 
