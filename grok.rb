@@ -4,24 +4,24 @@
 class Grok < Formula
   desc "Regular expressions macro engine. GROK is a tool like UNIX grep on steroids"
   homepage "https://github.com/aegoroff/grok"
-  version "0.6.1"
+  version "0.6.2"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/aegoroff/grok/releases/download/0.6.1/grok-0.6.1-x86_64-macos-none.tar.gz"
-      sha256 "ced23d604740ef9945b5af013209cd5268aa29621dda734c6c8959ff487812a7"
+      url "https://github.com/aegoroff/grok/releases/download/0.6.2/grok-0.6.2-x86_64-macos-none.tar.gz"
+      sha256 "0489748214c3f91af50fa789622d1fa983339b33b112843b0c6cf1160be2cd08"
     end
     if Hardware::CPU.arm?
-      url "https://github.com/aegoroff/grok/releases/download/0.6.1/grok-0.6.1-aarch64-macos-none.tar.gz"
-      sha256 "300313a49decd1d00d4dc0d9a4a53a6227704ac49acebf8f8a6cee30041a5a5e"
+      url "https://github.com/aegoroff/grok/releases/download/0.6.2/grok-0.6.2-aarch64-macos-none.tar.gz"
+      sha256 "8e906ffa748dc4b7d58e31469cc0a545cdc98b4a03907ccc529113a2499d42cc"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel?
-      url "https://github.com/aegoroff/grok/releases/download/0.6.1/grok-0.6.1-x86_64-linux-musl.tar.gz"
-      sha256 "4e8a3502d05293ca8976f769376bb43fc24817c2e83c8d35c76edc1aa5da26c9"
+      url "https://github.com/aegoroff/grok/releases/download/0.6.2/grok-0.6.2-x86_64-linux-musl.tar.gz"
+      sha256 "f5927747ccb39eb333daaaa13d1835b9ffc4942dc2acbdef95edd548fbf9fbe0"
     end
   end
 
